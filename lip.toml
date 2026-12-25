@@ -1,0 +1,23 @@
+format = 4
+id = "github.com/liNoyn/Aya"
+version = "0.2.0-beta"
+
+[info]
+name = "Aya"
+description = "Loads Java Edition resource packs on Bedrock for Windows directly from their ZIP archives"
+tags = ["visual", "resource-pack"]
+logo = "https://raw.githubusercontent.com/liNoyn/Aya/refs/heads/main/assets/icon.png"
+
+[[variants.""]]
+side = "client"
+platform = "win-x64"
+# What the player put in or chose is never overwritten or deleted.
+preserve = ["mods/Aya/packs/", "mods/Aya/data/"]
+
+[variants."".deps]
+"github.com/LiteLDev/LeviLamina" = "26.60.8 || 26.60.14"
+
+[[variants."".assets]]
+type = "zip"
+urls = ["https://{{id}}/releases/download/v{{version}}/Aya-{{version}}.zip"]
+place = [{ src = "Aya/", dest = "mods/Aya/" }]
