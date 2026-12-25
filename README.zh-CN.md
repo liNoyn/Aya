@@ -16,11 +16,11 @@ Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/Lite
 ## 效果展示
 
 使用 Kiln 加载 [Bare Bones](https://modrinth.com/resourcepack/bare-bones)，同时使用 [Arke](https://github.com/LiteLDev/Arke) 运行 Complementary Unbound 光影：
-![Bare Bones + Complementary Unbound](assets/arke.jpg)
+![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
+![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
-使用 Kiln 加载 [Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys)：
-![Dramatic Skys, morning](assets/sky-morning.jpg)
-![Dramatic Skys, dusk](assets/sky-dusk.jpg)
+使用 Kiln 在 Bare Bones 上叠加 [Cubic Sun & Moon](https://modrinth.com/resourcepack/cubic-sun-moon)（无光影）：
+![Cubic Sun & Moon + Bare Bones](assets/cubic-moon.jpg)
 
 ## 已知问题
 

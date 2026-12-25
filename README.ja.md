@@ -16,11 +16,11 @@ Kiln は、Minecraft 統合版（Bedrock Edition）用の [LeviLamina](https://g
 ## 実際の画面
 
 Kiln の [Bare Bones](https://modrinth.com/resourcepack/bare-bones) と、[Arke](https://github.com/LiteLDev/Arke) のシェーダー Complementary Unbound を一緒に使ったところ:
-![Bare Bones + Complementary Unbound](assets/arke.jpg)
+![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
+![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
-Kiln で [Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys) を使ったところ:
-![Dramatic Skys, morning](assets/sky-morning.jpg)
-![Dramatic Skys, dusk](assets/sky-dusk.jpg)
+Kiln で Bare Bones に [Cubic Sun & Moon](https://modrinth.com/resourcepack/cubic-sun-moon) を重ねたところ（シェーダーなし）:
+![Cubic Sun & Moon + Bare Bones](assets/cubic-moon.jpg)
 
 ## 既知の問題
 

@@ -16,11 +16,11 @@ Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft
 ## Showcase
 
 [Bare Bones](https://modrinth.com/resourcepack/bare-bones) runs on Kiln, together with the Complementary Unbound shader on [Arke](https://github.com/LiteLDev/Arke):
-![Bare Bones + Complementary Unbound](assets/arke.jpg)
+![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
+![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
-[Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys) runs on Kiln:
-![Dramatic Skys, morning](assets/sky-morning.jpg)
-![Dramatic Skys, dusk](assets/sky-dusk.jpg)
+[Cubic Sun & Moon](https://modrinth.com/resourcepack/cubic-sun-moon) on top of Bare Bones, without a shader:
+![Cubic Sun & Moon + Bare Bones](assets/cubic-moon.jpg)
 
 ## Known Issues
 
