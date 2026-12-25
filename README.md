@@ -15,21 +15,18 @@ Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft
 
 ## Showcase
 
-[Bare Bones](https://modrinth.com/resourcepack/bare-bones) runs on Kiln:
-![Bare Bones](assets/bare-bones.jpg)
-
-[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x) runs on Kiln:
-![Faithful 64x](assets/faithful-64x.jpg)
-
-Bare Bones on Kiln together with the Complementary Unbound shader on [Arke](https://github.com/LiteLDev/Arke):
+[Bare Bones](https://modrinth.com/resourcepack/bare-bones) runs on Kiln, together with the Complementary Unbound shader on [Arke](https://github.com/LiteLDev/Arke):
 ![Bare Bones + Complementary Unbound](assets/arke.jpg)
+
+[Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys) runs on Kiln:
+![Dramatic Skys, morning](assets/sky-morning.jpg)
+![Dramatic Skys, dusk](assets/sky-dusk.jpg)
 
 ## Known Issues
 
 - Not every pack looks exactly as in Java Edition. This is a beta: keep a backup of your worlds.
 - Shaders inside a resource pack do not run.
 - Rarely, the game stood still for 8 to 20 seconds during a switch, and once it closed while starting with a pack active. The causes are not known.
-- Tried on one PC with an NVIDIA card only.
 
 More in the [guide](GUIDE.md#known-limits).
 
@@ -49,7 +46,6 @@ Settings and details are in the [guide](GUIDE.md).
 Please [include](https://github.com/liNoyn/Kiln/issues):
 
 - Kiln, game and LeviLamina versions
-- GPU model
 - Resource pack name and version, and the order if there are several
 - Steps to reproduce and screenshots
 - `mods/Kiln/data/packswitch.log` (it can contain folder names of your PC)

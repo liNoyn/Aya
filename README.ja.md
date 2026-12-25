@@ -15,21 +15,18 @@ Kiln は、Minecraft 統合版（Bedrock Edition）用の [LeviLamina](https://g
 
 ## 実際の画面
 
-Kiln で [Bare Bones](https://modrinth.com/resourcepack/bare-bones) を使ったところ:
-![Bare Bones](assets/bare-bones.jpg)
-
-Kiln で [Faithful 64x](https://modrinth.com/resourcepack/faithful-64x) を使ったところ:
-![Faithful 64x](assets/faithful-64x.jpg)
-
-Kiln の Bare Bones と、[Arke](https://github.com/LiteLDev/Arke) のシェーダー Complementary Unbound を一緒に使ったところ:
+Kiln の [Bare Bones](https://modrinth.com/resourcepack/bare-bones) と、[Arke](https://github.com/LiteLDev/Arke) のシェーダー Complementary Unbound を一緒に使ったところ:
 ![Bare Bones + Complementary Unbound](assets/arke.jpg)
+
+Kiln で [Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys) を使ったところ:
+![Dramatic Skys, morning](assets/sky-morning.jpg)
+![Dramatic Skys, dusk](assets/sky-dusk.jpg)
 
 ## 既知の問題
 
 - すべてのパックがJava版と同じ見た目になるわけではありません。ベータ版なので、ワールドはバックアップを取ってください。
 - リソースパックの中のシェーダーは動きません。
 - まれに、切り替え中にゲームが8〜20秒止まることがありました。パックを有効にした起動の途中で、1度だけゲームが終了したこともあります。どちらも原因は分かっていません。
-- NVIDIAのグラフィックボードを使うPC 1台でだけ試しました。
 
 ほかの限界は[説明書](GUIDE.ja.md#今の限界)にあります。
 
@@ -49,7 +46,6 @@ Minecraft Bedrock 1.26.60.05 と、LeviLamina クライアント版 26.60.8 か 
 [報告](https://github.com/liNoyn/Kiln/issues)には、次のことを書いてください。
 
 - Kiln、ゲーム、LeviLamina のバージョン
-- グラフィックボードの型番
 - リソースパックの名前と版。重ねているときは順番も
 - 再現の手順と画像
 - `mods/Kiln/data/packswitch.log`（PCのフォルダー名が入ることがあります）

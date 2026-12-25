@@ -15,21 +15,18 @@ Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/Lite
 
 ## 效果展示
 
-使用 Kiln 加载 [Bare Bones](https://modrinth.com/resourcepack/bare-bones)：
-![Bare Bones](assets/bare-bones.jpg)
-
-使用 Kiln 加载 [Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)：
-![Faithful 64x](assets/faithful-64x.jpg)
-
-使用 Kiln 加载 Bare Bones，同时使用 [Arke](https://github.com/LiteLDev/Arke) 运行 Complementary Unbound 光影：
+使用 Kiln 加载 [Bare Bones](https://modrinth.com/resourcepack/bare-bones)，同时使用 [Arke](https://github.com/LiteLDev/Arke) 运行 Complementary Unbound 光影：
 ![Bare Bones + Complementary Unbound](assets/arke.jpg)
+
+使用 Kiln 加载 [Dramatic Skys](https://modrinth.com/resourcepack/dramatic-skys)：
+![Dramatic Skys, morning](assets/sky-morning.jpg)
+![Dramatic Skys, dusk](assets/sky-dusk.jpg)
 
 ## 已知问题
 
 - 并非所有资源包都与 Java 版完全一致。这是测试版，请备份你的世界。
 - 不运行资源包内的着色器。
 - 少数情况下，切换时游戏曾停顿 8 至 20 秒；还有一次，启用资源包的游戏在启动途中自行退出。原因均不清楚。
-- 仅在一台使用 NVIDIA 显卡的电脑上测试过。
 
 其他限制见[说明](GUIDE.zh-CN.md#已知限制)。
 
@@ -49,7 +46,6 @@ Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/Lite
 [报告](https://github.com/liNoyn/Kiln/issues)时请包含：
 
 - Kiln、游戏和 LeviLamina 的版本
-- 显卡型号
 - 资源包的名称和版本；叠加多个时请写明顺序
 - 复现步骤和截图
 - `mods/Kiln/data/packswitch.log`（其中可能含有电脑上的文件夹名称）
