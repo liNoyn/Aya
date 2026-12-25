@@ -19,6 +19,9 @@ Kiln の [Bare Bones](https://modrinth.com/resourcepack/bare-bones) と、[Arke]
 ![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
 ![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
+[Redstone Tweaks](https://modrinth.com/resourcepack/redstone-tweaks) で、信号の強さやブロックの状態を数字で見たところ（Arke のシェーダー [Ray](https://github.com/kuwacom/ray) と一緒に）:
+![Redstone Tweaks + Ray](assets/redstone.jpg)
+
 Kiln で Bare Bones に [Cubic Sun & Moon](https://modrinth.com/resourcepack/cubic-sun-moon) を重ねたところ（シェーダーなし）:
 ![Cubic Sun & Moon + Bare Bones](assets/cubic-moon.jpg)
 

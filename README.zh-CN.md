@@ -19,6 +19,9 @@ Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/Lite
 ![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
 ![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
+使用 [Redstone Tweaks](https://modrinth.com/resourcepack/redstone-tweaks) 显示信号强度和方块状态（同时使用 Arke 的 [Ray](https://github.com/kuwacom/ray) 光影）：
+![Redstone Tweaks + Ray](assets/redstone.jpg)
+
 使用 Kiln 在 Bare Bones 上叠加 [Cubic Sun & Moon](https://modrinth.com/resourcepack/cubic-sun-moon)（无光影）：
 ![Cubic Sun & Moon + Bare Bones](assets/cubic-moon.jpg)
 

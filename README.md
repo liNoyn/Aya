@@ -19,6 +19,9 @@ Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft
 ![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
 ![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
+[Redstone Tweaks](https://modrinth.com/resourcepack/redstone-tweaks) shows signal strength and the state of blocks (with the [Ray](https://github.com/kuwacom/ray) shader on Arke):
+![Redstone Tweaks + Ray](assets/redstone.jpg)
+
 [Cubic Sun & Moon](https://modrinth.com/resourcepack/cubic-sun-moon) on top of Bare Bones, without a shader:
 ![Cubic Sun & Moon + Bare Bones](assets/cubic-moon.jpg)
 
