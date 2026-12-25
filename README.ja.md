@@ -1,52 +1,71 @@
-<div align="center">
-
 # Kiln
+
+<div align="center">
 
 [![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
 ![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-Windows%20x64-62b47a?style=flat-square)
 [![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
 [![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
 
-[English](README.md) · 日本語 · [简体中文](README.zh-CN.md)
-
 </div>
 
-**Java版のリソースパック**を、ダウンロードしたZIPのまま統合版（Windows）で使うためのMODです。遊びながら切り替えられます。Java版を持っていなくても使えます。
+日本語 | [中文](README.zh-CN.md) | [English](README.md)
+
+Kiln は、Minecraft 統合版（Bedrock Edition）用の [LeviLamina](https://github.com/LiteLDev/LeviLamina) MODです。Java版のリソースパックを、ダウンロードしたZIPのままWindows版で読み込み、**遊びながら**切り替えられます。Java版は必要ありません。
 
 ## 実際の画面
 
-|パックなし|[Bare Bones](https://modrinth.com/resourcepack/bare-bones)|[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)|
-|:---:|:---:|:---:|
-|<img src="assets/none.jpg" width="270" alt="">|<img src="assets/bare-bones.jpg" width="270" alt="Bare Bones">|<img src="assets/faithful-64x.jpg" width="270" alt="Faithful 64x">|
+Kiln で [Bare Bones](https://modrinth.com/resourcepack/bare-bones) を使ったところ:
+![Bare Bones](assets/bare-bones.jpg)
 
-Kilnで Bare Bones、[Arke](https://github.com/LiteLDev/Arke) で影MODの Complementary Unbound を使ったところ:
+Kiln で [Faithful 64x](https://modrinth.com/resourcepack/faithful-64x) を使ったところ:
+![Faithful 64x](assets/faithful-64x.jpg)
 
+Kiln の Bare Bones と、[Arke](https://github.com/LiteLDev/Arke) のシェーダー Complementary Unbound を一緒に使ったところ:
 ![Bare Bones + Complementary Unbound](assets/arke.jpg)
 
-## 入れ方
+## 既知の問題
 
-Minecraft Bedrock **1.26.60.05** と、[LeviLamina](https://github.com/LiteLDev/LeviLamina) クライアント版 26.60.8 か 26.60.14 が必要です。
-
-1. ZIPの中の `Kiln` フォルダーを、ゲームの `mods` フォルダーに入れます。
-2. ゲームを起動して **F6** を押します。
-3. 「**Javaパックのフォルダーを開く**」を押し、パックのZIPを入れます。
-4. パックの ▶ を押して「**完了**」を押します。
-
-**F3+T** でパックを読み直します。詳しくは[説明書](GUIDE.ja.md)へ。
-
-## 今の限界
-
-- ベータ版です。すべてのパックがJava版とまったく同じ見た目になるわけではありません。ワールドはバックアップを取ってください。
+- すべてのパックがJava版と同じ見た目になるわけではありません。ベータ版なので、ワールドはバックアップを取ってください。
 - リソースパックの中のシェーダーは動きません。
 - まれに、切り替え中にゲームが8〜20秒止まることがありました。パックを有効にした起動の途中で、1度だけゲームが終了したこともあります。どちらも原因は分かっていません。
 - NVIDIAのグラフィックボードを使うPC 1台でだけ試しました。
 
-すべての一覧は[説明書](GUIDE.ja.md#今の限界)にあります。
+ほかの限界は[説明書](GUIDE.ja.md#今の限界)にあります。
+
+## 使い方
+
+Minecraft Bedrock 1.26.60.05 と、LeviLamina クライアント版 26.60.8 か 26.60.14 が必要です。`Kiln` フォルダーを `mods` に、パックのZIPを `mods/Kiln/packs` に入れます。
+
+| キー | 動作 |
+| --- | --- |
+| `F6` | パックと順番を選ぶ |
+| `F3+T` | パックを読み直す |
+
+設定と詳しい説明は[説明書](GUIDE.ja.md)にあります。
 
 ## 不具合の報告
 
-ゲーム、LeviLamina、Kilnのバージョン、グラフィックボード、パックの名前と版、したことを、画像を付けて[こちら](https://github.com/liNoyn/Kiln/issues)へ。
+[報告](https://github.com/liNoyn/Kiln/issues)には、次のことを書いてください。
 
-## 利用条件
+- Kiln、ゲーム、LeviLamina のバージョン
+- グラフィックボードの型番
+- リソースパックの名前と版。重ねているときは順番も
+- 再現の手順と画像
+- `mods/Kiln/data/packswitch.log`（PCのフォルダー名が入ることがあります）
 
-無料で使えます。ソースコードは公開していません。[LICENSE.txt](LICENSE.txt) と [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) を見てください。画像のパックは各作者のもので、付属していません。公式のMinecraft製品ではなく、MojangやMicrosoftの承認や関係はありません。
+## 使っている部品
+
+| 部品 | ライセンス |
+| --- | --- |
+| LeviLamina（付属していません） | LGPL-3.0 |
+| ModMenu, Harness | MIT |
+| ModMenuBE (C API) | MIT |
+| Dear ImGui | MIT |
+| nlohmann/json | MIT |
+| miniz | MIT |
+| stb | MIT |
+| Chunker のブロック状態の対応表 | MIT |
+| LeviLamina 付属ヘッダーの一部 | MIT, BSL-1.0, BSD, Apache-2.0 |
+
+全文は [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) にあります。Kiln は無料で使えます。ソースコードは公開していません（[LICENSE.txt](LICENSE.txt)）。画像のパックは各作者のもので、付属していません。公式のMinecraft製品ではなく、MojangやMicrosoftの承認や関係はありません。

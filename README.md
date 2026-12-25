@@ -1,52 +1,71 @@
-<div align="center">
-
 # Kiln
+
+<div align="center">
 
 [![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
 ![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-Windows%20x64-62b47a?style=flat-square)
 [![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
 [![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
 
-English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
-
 </div>
 
-Kiln lets you use **Java Edition resource packs** in Minecraft Bedrock Edition for Windows, as the ZIP you downloaded. Switch them while you play. You do not need Java Edition.
+[日本語](README.ja.md) | [中文](README.zh-CN.md) | English
+
+Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft Bedrock Edition. It loads Java Edition resource packs on Bedrock for Windows, straight from the downloaded ZIP, and switches them **while you play**. Java Edition is not needed.
 
 ## Showcase
 
-|Without a pack|[Bare Bones](https://modrinth.com/resourcepack/bare-bones)|[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)|
-|:---:|:---:|:---:|
-|<img src="assets/none.jpg" width="270" alt="">|<img src="assets/bare-bones.jpg" width="270" alt="Bare Bones">|<img src="assets/faithful-64x.jpg" width="270" alt="Faithful 64x">|
+[Bare Bones](https://modrinth.com/resourcepack/bare-bones) runs on Kiln:
+![Bare Bones](assets/bare-bones.jpg)
 
-Bare Bones with Kiln, and the shader pack Complementary Unbound with [Arke](https://github.com/LiteLDev/Arke):
+[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x) runs on Kiln:
+![Faithful 64x](assets/faithful-64x.jpg)
 
+Bare Bones on Kiln together with the Complementary Unbound shader on [Arke](https://github.com/LiteLDev/Arke):
 ![Bare Bones + Complementary Unbound](assets/arke.jpg)
 
-## Install
+## Known Issues
 
-Needs Minecraft Bedrock **1.26.60.05** and the [LeviLamina](https://github.com/LiteLDev/LeviLamina) client 26.60.8 or 26.60.14.
-
-1. Put the `Kiln` folder of the ZIP into the `mods` folder of the game.
-2. Start the game and press **F6**.
-3. Press **Open Java Pack Folder** and put your pack ZIPs there.
-4. Press the arrow of a pack, then **Done**.
-
-**F3+T** reads the packs again. More in the [guide](GUIDE.md).
-
-## Known issues
-
-- This is a beta, and not every pack looks exactly as in Java Edition. Keep a backup of your worlds.
+- Not every pack looks exactly as in Java Edition. This is a beta: keep a backup of your worlds.
 - Shaders inside a resource pack do not run.
-- Rarely, the game stood still for 8 to 20 seconds during a switch. Once it closed while starting with a pack active. The causes are not known.
+- Rarely, the game stood still for 8 to 20 seconds during a switch, and once it closed while starting with a pack active. The causes are not known.
 - Tried on one PC with an NVIDIA card only.
 
-The full list is in the [guide](GUIDE.md#known-limits).
+More in the [guide](GUIDE.md#known-limits).
+
+## Usage
+
+Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14. Put the `Kiln` folder into `mods`, and your packs into `mods/Kiln/packs`.
+
+| Key | Action |
+| --- | --- |
+| `F6` | Choose packs and their order |
+| `F3+T` | Read the packs again |
+
+Settings and details are in the [guide](GUIDE.md).
 
 ## Reporting issues
 
-Please [tell](https://github.com/liNoyn/Kiln/issues) the versions of the game, LeviLamina and Kiln, your graphics card, the pack and its version, and what you did, with a screenshot.
+Please [include](https://github.com/liNoyn/Kiln/issues):
 
-## License
+- Kiln, game and LeviLamina versions
+- GPU model
+- Resource pack name and version, and the order if there are several
+- Steps to reproduce and screenshots
+- `mods/Kiln/data/packswitch.log` (it can contain folder names of your PC)
 
-Free to use; the source code is not published. See [LICENSE.txt](LICENSE.txt) and [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). The packs in the screenshots belong to their authors and are not included. Not an official Minecraft product; not approved by or associated with Mojang or Microsoft.
+## Third-party components
+
+| Component | License |
+| --- | --- |
+| LeviLamina (not included) | LGPL-3.0 |
+| ModMenu, Harness | MIT |
+| ModMenuBE (C API) | MIT |
+| Dear ImGui | MIT |
+| nlohmann/json | MIT |
+| miniz | MIT |
+| stb | MIT |
+| Chunker block state mappings | MIT |
+| Parts of LeviLamina's bundled headers | MIT, BSL-1.0, BSD, Apache-2.0 |
+
+Full texts: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Kiln itself is free to use, without published source: [LICENSE.txt](LICENSE.txt). Packs in the screenshots belong to their authors and are not included. Not an official Minecraft product; not approved by or associated with Mojang or Microsoft.
