@@ -1,3 +1,5 @@
+<div align="center">
+
 # Kiln
 
 [![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
@@ -5,9 +7,29 @@
 [![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
 [![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
 
-[English](README.md) · [日本語](README.ja.md)
+[English](README.md) · [日本語](README.ja.md) · 简体中文
+
+</div>
 
 Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源包**，下载的 ZIP 无需改动。可以一边游玩一边选择、叠加和移除：无需转换，无需重启，也不用退出世界。**不需要拥有 Java 版。**
+
+## 效果展示
+
+基岩版中的同一地点，在游玩时切换：
+
+|无资源包|[Bare Bones](https://modrinth.com/resourcepack/bare-bones)|[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)|
+|:---:|:---:|:---:|
+|<img src="assets/none.jpg" width="270" alt="">|<img src="assets/bare-bones.jpg" width="270" alt="Bare Bones">|<img src="assets/faithful-64x.jpg" width="270" alt="Faithful 64x">|
+
+使用 Kiln 加载 [Bare Bones](https://modrinth.com/resourcepack/bare-bones)，并使用 [Arke](https://github.com/LiteLDev/Arke) 运行光影包 Complementary Unbound：
+
+![Bare Bones + Complementary Unbound](assets/arke.jpg)
+
+Kiln 的界面（F6），尚未放入资源包时：
+
+![F6](assets/f6.zh-CN.jpg)
+
+以上均为游戏截图。资源包归各自作者所有，不随 Kiln 附带。
 
 |||
 |---|---|
@@ -41,7 +63,8 @@ Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源�
 
 你的 ZIP 文件不会被修改。
 
-### 遇到问题时
+<details>
+<summary><b>遇到问题时</b></summary>
 
 |画面显示|含义|
 |---|---|
@@ -53,6 +76,8 @@ Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源�
 |“Kiln 已停用”|游戏版本不符|
 
 即使在切换途中强制关闭游戏，下次启动时也只会是之前的或新的资源包，不会混在一起。
+
+</details>
 
 ### 移除
 
@@ -73,6 +98,13 @@ Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源�
 ## 已知限制
 
 - **不运行着色器。** 资源包内的核心着色器和画面效果同样如此。只有两种用途会读取数值并加以模仿：深色界面的标题颜色，以及物品的发光像素。Complementary 等光影包请使用 [Arke](#与-arke-一起使用)。
+- 少见：开发期间，切换资源包时游戏曾停顿 8 至 20 秒，随后恢复（约 440 次中有 3 次）。原因尚不清楚。
+- 开发期间曾有一次，启用资源包的游戏在启动途中自行退出。之后可以正常启动，在相同条件下重试十次也没有再次发生。原因尚不清楚。
+- 未经测试：其他版本的游戏、一块 NVIDIA 显卡以外的显卡、触控与手柄，以及连续数小时的游玩。
+
+<details>
+<summary><b>其他细微差异与限制</b></summary>
+
 - 部分界面仍保留基岩版的布局，例如熔炉旁的配方书；资源包没有你所用语言的文字时，会使用基岩版的文字。
 - 无法使用依赖基岩版所没有的信息的条件：其他模组的数据、生物的 NBT、观察者的方向等。`custom_model_data` 仅在服务器将其保留在物品数据中时有效（`CustomModelData` 或 `minecraft:custom_model_data`）。
 - 接近但不完全相同：Boss 栏填充的颜色、附魔光效的颜色、物品栏中的玻璃板（以格子的灰色为底绘制，因此在画面下方的快捷栏中略亮）。
@@ -81,9 +113,8 @@ Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源�
 - 资源包没有更改图片或形状的方块和生物头颅，在手中和物品展示框中也保持基岩版的外观和朝向。
 - 面向 Java 1.21.4 的资源包没有某些较新内容的图片（幼年动物、寒带与热带动物、矛等），这些部分保持基岩版的外观。
 - 刚进入世界或切换维度后，切换资源包最长可能需要约八秒。
-- 少见：开发期间，切换资源包时游戏曾停顿 8 至 20 秒，随后恢复（约 440 次中有 3 次）。原因尚不清楚。
-- 开发期间曾有一次，启用资源包的游戏在启动途中自行退出。之后可以正常启动，在相同条件下重试十次也没有再次发生。原因尚不清楚。
-- 未经测试：其他版本的游戏、一块 NVIDIA 显卡以外的显卡、触控与手柄，以及连续数小时的游玩。
+
+</details>
 
 ## 与 Arke 一起使用
 
@@ -114,6 +145,22 @@ Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源�
 切换记录在 `mods/Kiln/data/packswitch.log`，各阶段的用时在 `switches.log`。其中含有资源包的名称，也可能含有电脑上的文件夹名称，请在附上之前先查看内容。请不要附上他人制作的资源包或游戏文件。
 
 报告地址：<https://github.com/liNoyn/Kiln/issues>。
+
+## 第三方组件
+
+|组件|许可证|
+|---|---|
+|LeviLamina（需自行安装，不附带）|LGPL-3.0|
+|Dear ImGui|MIT|
+|JSON for Modern C++|MIT|
+|miniz|MIT|
+|stb|MIT|
+|ModMenuBE (C API)|MIT|
+|ModMenu, Harness (liNoyn)|MIT|
+|Chunker 的方块状态对应表|MIT|
+|LeviLamina 所带各库的少量内容|MIT、BSL-1.0、BSD、Apache-2.0|
+
+各组件的用途和许可证全文见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
 
 ## 使用条件
 

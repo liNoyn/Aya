@@ -1,3 +1,5 @@
+<div align="center">
+
 # Kiln
 
 [![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
@@ -5,9 +7,29 @@
 [![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
 [![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
 
-[日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+English · [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
+
+</div>
 
 Kiln lets you use **Java Edition resource packs** in Minecraft Bedrock Edition for Windows, as the ZIP you downloaded. You choose, stack and remove them while you play: no conversion, no restart, no leaving the world. **You do not need Java Edition.**
+
+## Showcase
+
+The same place in Bedrock, changed while playing:
+
+|Without a pack|[Bare Bones](https://modrinth.com/resourcepack/bare-bones)|[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)|
+|:---:|:---:|:---:|
+|<img src="assets/none.jpg" width="270" alt="">|<img src="assets/bare-bones.jpg" width="270" alt="Bare Bones">|<img src="assets/faithful-64x.jpg" width="270" alt="Faithful 64x">|
+
+[Bare Bones](https://modrinth.com/resourcepack/bare-bones) with Kiln, and the shader pack Complementary Unbound with [Arke](https://github.com/LiteLDev/Arke):
+
+![Bare Bones + Complementary Unbound](assets/arke.jpg)
+
+The screen of Kiln (F6), before the first pack is put in:
+
+![F6](assets/f6.en.jpg)
+
+These are screenshots of the game. The packs belong to their authors and do not come with Kiln.
 
 |||
 |---|---|
@@ -41,7 +63,8 @@ The button at the top left chooses the language of this screen and of the messag
 
 Your ZIP files are never changed.
 
-### When something goes wrong
+<details>
+<summary><b>When something goes wrong</b></summary>
 
 |What you see|What it means|
 |---|---|
@@ -53,6 +76,8 @@ Your ZIP files are never changed.
 |"Kiln is off"|The version of the game does not fit|
 
 A switch that is cut off, even by closing the game by force, leaves either the packs before or the new ones, never a mix.
+
+</details>
 
 ### Remove
 
@@ -73,6 +98,13 @@ It was tried with 23 published and private packs. Most of them were compared wit
 ## Known limits
 
 - **Shaders do not run.** This includes the core shaders and post effects inside a resource pack. Two uses are read and imitated: the colour of labels on dark screens and shining pixels of items. For shader packs such as Complementary use [Arke](#together-with-arke).
+- Rare: during development the game sometimes stood still for 8 to 20 seconds while packs were changed (3 of about 440 switches) and then went on. The cause is not known.
+- Once during development the game ended by itself while it was starting with a pack active. It started normally afterwards and in the ten starts made to repeat it. The cause is not known.
+- Not checked: other versions of the game, other graphics cards than one NVIDIA card, touch and controllers, and sessions of many hours.
+
+<details>
+<summary><b>Smaller differences and limits</b></summary>
+
 - Bedrock keeps the arrangement of some of its own screens, for example the recipe book beside a furnace, and its own words where a pack has none for your language.
 - Conditions on things Bedrock does not know are not used: data of other mods, NBT of mobs, the direction a mob looks at the viewer from. `custom_model_data` counts only where a server left it in the data of an item (`CustomModelData` or `minecraft:custom_model_data`).
 - Close, but not the same: the colour of the fill of boss bars, the colour of the enchantment shimmer, glass panes in slots (painted on the grey of a slot, so a little lighter in the bar at the bottom).
@@ -81,9 +113,8 @@ It was tried with 23 published and private packs. Most of them were compared wit
 - Blocks and mob heads whose pictures or shapes a pack does not change keep Bedrock's look and pose, also in hands and item frames.
 - A pack for Java 1.21.4 has no pictures for some newer things (young animals, cold and warm animals, spears). Those keep Bedrock's.
 - Right after entering a world or changing the dimension a switch can take up to about eight seconds.
-- Rare: during development the game sometimes stood still for 8 to 20 seconds while packs were changed (3 of about 440 switches) and then went on. The cause is not known.
-- Once during development the game ended by itself while it was starting with a pack active. It started normally afterwards and in the ten starts made to repeat it. The cause is not known.
-- Not checked: other versions of the game, other graphics cards than one NVIDIA card, touch and controllers, and sessions of many hours.
+
+</details>
 
 ## Together with Arke
 
@@ -114,6 +145,22 @@ First see whether it is listed under "Known limits", and whether it is gone when
 `mods/Kiln/data/packswitch.log` tells what a switch did, `switches.log` how long each part of it took. They hold names of packs and may hold folders of your PC: read them before you attach them. Do not attach packs or files of the game that others made.
 
 The place for reports is <https://github.com/liNoyn/Kiln/issues>.
+
+## Third-party components
+
+|Component|License|
+|---|---|
+|LeviLamina (installed by you, not included)|LGPL-3.0|
+|Dear ImGui|MIT|
+|JSON for Modern C++|MIT|
+|miniz|MIT|
+|stb|MIT|
+|ModMenuBE (C API)|MIT|
+|ModMenu, Harness (liNoyn)|MIT|
+|Block state mappings of Chunker|MIT|
+|Small parts of the libraries LeviLamina brings|MIT, BSL-1.0, BSD, Apache-2.0|
+
+What each is used for, and the full texts: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
 ## License
 

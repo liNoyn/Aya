@@ -1,3 +1,5 @@
+<div align="center">
+
 # Kiln
 
 [![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
@@ -5,9 +7,29 @@
 [![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
 [![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
 
-[English](README.md) · [简体中文](README.zh-CN.md)
+[English](README.md) · 日本語 · [简体中文](README.zh-CN.md)
+
+</div>
 
 Java版のリソースパックを、ダウンロードしたZIPのまま統合版（Bedrock、Windows）で使うためのMODです。ワールドで遊びながら、選ぶ・重ねる・外すができます。変換も、再起動も、ワールドの入り直しも要りません。**Java版を持っていなくても使えます。**
+
+## 実際の画面
+
+統合版の同じ場所を、遊びながら切り替えたところです。
+
+|パックなし|[Bare Bones](https://modrinth.com/resourcepack/bare-bones)|[Faithful 64x](https://modrinth.com/resourcepack/faithful-64x)|
+|:---:|:---:|:---:|
+|<img src="assets/none.jpg" width="270" alt="">|<img src="assets/bare-bones.jpg" width="270" alt="Bare Bones">|<img src="assets/faithful-64x.jpg" width="270" alt="Faithful 64x">|
+
+Kilnで [Bare Bones](https://modrinth.com/resourcepack/bare-bones)、[Arke](https://github.com/LiteLDev/Arke) で影MODの Complementary Unbound を使ったところです。
+
+![Bare Bones + Complementary Unbound](assets/arke.jpg)
+
+Kilnの画面（F6）。最初のパックを入れる前です。
+
+![F6](assets/f6.ja.jpg)
+
+どれもゲームの画面を写したものです。パックはそれぞれの作者のもので、Kilnには付属していません。
 
 |||
 |---|---|
@@ -41,7 +63,8 @@ Java版のリソースパックを、ダウンロードしたZIPのまま統合�
 
 元のZIPは書き換えません。
 
-### うまくいかないとき
+<details>
+<summary><b>うまくいかないとき</b></summary>
 
 |画面に出ること|意味と、すること|
 |---|---|
@@ -53,6 +76,8 @@ Java版のリソースパックを、ダウンロードしたZIPのまま統合�
 |「Kilnは動いていません」|ゲームのバージョンが合っていません|
 
 切り替えの途中でゲームを強制終了しても、次の起動では「前のパック」か「新しいパック」のどちらかになり、混ざった状態にはなりません。
+
+</details>
 
 ### やめるとき
 
@@ -73,6 +98,13 @@ Java版のリソースパックを、ダウンロードしたZIPのまま統合�
 ## 今の限界
 
 - **シェーダーは動かしません。** リソースパックの中のコアシェーダーや画面効果も同じです。ただし、暗い画面の見出しの色と、アイテムの光る画素の2つは、書かれた値を読み取って再現します。Complementaryなどの影MODは [Arke](#影modといっしょに使う) を使ってください。
+- まれに、切り替え中にゲームが8〜20秒止まり、その後は続くことがありました（開発中の約440回で3回）。原因はまだ分かっていません。
+- 開発中に1度、パックを有効にしたゲームが起動の途中で終了しました。次からは普通に起動し、同じ条件で10回試しても起きませんでした。原因は分かっていません。
+- 確かめていないもの: ほかのバージョンのゲーム、NVIDIA以外のグラフィックボード、タッチとコントローラー、何時間も続けた遊び。
+
+<details>
+<summary><b>そのほかの細かい違いと限界</b></summary>
+
 - かまどの横のレシピ本など、統合版の画面の並びが残る所があります。パックに自分の言語の文がない所は、統合版の言葉のままです。
 - 統合版にない値を使う条件は使えません。ほかのMODのデータ、モブのNBT、見る人の方向などです。`custom_model_data` は、サーバーが品物のデータに残している場合（`CustomModelData` か `minecraft:custom_model_data`）だけ使います。
 - 近いけれど同じではないもの: ボスバーの中身の色、エンチャントの光沢の色、持ち物欄の板ガラス（枠の灰色に重ねた絵なので、画面の下の欄では少し明るく見えます）。
@@ -81,9 +113,8 @@ Java版のリソースパックを、ダウンロードしたZIPのまま統合�
 - パックが絵や形を変えていないブロックやモブの頭は、手に持ったときや額縁の中でも、統合版の見た目と向きのままです。
 - Java 1.21.4向けのパックには、新しいもの（子どもの動物、寒い所と暖かい所の動物、槍など）の絵がないことがあります。その部分は統合版の絵のままです。
 - ワールドに入った直後や、ネザーなどへ移った直後の切り替えは、最大8秒ほどかかることがあります。
-- まれに、切り替え中にゲームが8〜20秒止まり、その後は続くことがありました（開発中の約440回で3回）。原因はまだ分かっていません。
-- 開発中に1度、パックを有効にしたゲームが起動の途中で終了しました。次からは普通に起動し、同じ条件で10回試しても起きませんでした。原因は分かっていません。
-- 確かめていないもの: ほかのバージョンのゲーム、NVIDIA以外のグラフィックボード、タッチとコントローラー、何時間も続けた遊び。
+
+</details>
 
 ## 影MODといっしょに使う
 
@@ -114,6 +145,22 @@ Iris／OptiFine用の影MODは [Arke](https://github.com/LiteLDev/Arke) が担�
 切り替えの記録は `mods/Kiln/data/packswitch.log`、段階ごとの時間は `switches.log` にあります。パックの名前や、PCのフォルダー名が入ることがあります。中を見てから添付してください。他人が作ったパックやゲームのファイルは添付しないでください。
 
 報告先は <https://github.com/liNoyn/Kiln/issues> です。
+
+## 使っている部品
+
+|部品|ライセンス|
+|---|---|
+|LeviLamina（別に入れるもの。付属していません）|LGPL-3.0|
+|Dear ImGui|MIT|
+|JSON for Modern C++|MIT|
+|miniz|MIT|
+|stb|MIT|
+|ModMenuBE (C API)|MIT|
+|ModMenu, Harness (liNoyn)|MIT|
+|Chunker のブロック状態の対応表|MIT|
+|LeviLamina に付いてくるライブラリの小さな一部|MIT、BSL-1.0、BSD、Apache-2.0|
+
+それぞれの用途とライセンスの全文は [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) にあります。
 
 ## 利用条件
 
