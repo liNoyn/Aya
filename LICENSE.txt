@@ -1,34 +1,34 @@
-KILN - TERMS OF USE FOR THE COMPILED MOD
+AYA - TERMS OF USE FOR THE COMPILED MOD
 Copyright (c) 2026 liNoyn. All rights reserved, except as granted here.
 
-"Kiln" means the files of the release archive that were made by its author:
-Kiln.dll, java_base.json, sound_map.json, modmenu.json, manifest.json and the
+"Aya" means the files of the release archive that were made by its author:
+Aya.dll, java_base.json, sound_map.json, modmenu.json, manifest.json and the
 documents. It does not mean the parts of others listed in
 THIRD-PARTY-NOTICES.txt. Those parts stay under their own licenses, and
 nothing in these terms limits a right that such a license gives you.
 
-1. You may use Kiln free of charge, privately or while recording and
+1. You may use Aya free of charge, privately or while recording and
    streaming, with any resource pack you may use.
 2. You may keep copies for yourself. You may pass on the release archive
    whole and unchanged, free of charge, together with a link to
-   https://github.com/liNoyn/Kiln . Mod packs may contain it on the same terms.
-3. You may not sell Kiln, present it as your own work, or pass on changed
+   https://github.com/liNoyn/Aya . Mod packs may contain it on the same terms.
+3. You may not sell Aya, present it as your own work, or pass on changed
    versions of the author's files.
-4. The source code of Kiln is not published and no right to it is granted.
+4. The source code of Aya is not published and no right to it is granted.
 
-5. Kiln.dll uses LeviLamina, which is covered by the GNU Lesser General
+5. Aya.dll uses LeviLamina, which is covered by the GNU Lesser General
    Public License, version 3 (see licenses/LGPL-3.0.txt and
    licenses/GPL-3.0.txt). LeviLamina is a separate library, loaded when the
    game starts; it is not part of this archive and you can replace it with a
    compatible version of your own. You may modify the portions of LeviLamina
-   contained in Kiln.dll, and you may reverse engineer Kiln.dll for debugging
+   contained in Aya.dll, and you may reverse engineer Aya.dll for debugging
    such modifications. Section 3 above does not apply to that.
 
-6. KILN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+6. AYA IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
    IT CHANGES HOW A RUNNING GAME DRAWS; KEEP BACKUPS OF YOUR WORLDS. TO THE
    EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE THAT COMES
    FROM USING IT.
 
-Kiln contains no picture, sound, model file or program of Minecraft and no
+Aya contains no picture, sound, model file or program of Minecraft and no
 resource pack. It is not an official Minecraft product and is not approved by
 or associated with Mojang or Microsoft.

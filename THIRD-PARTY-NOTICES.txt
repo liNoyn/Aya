@@ -1,17 +1,17 @@
-THIRD-PARTY NOTICES FOR KILN
+THIRD-PARTY NOTICES FOR AYA
 
 1. LeviLamina 26.60.14 (GNU LGPL, version 3)
    https://github.com/LiteLDev/LeviLamina , Copyright (c) LiteLDev and contributors
 
-   Kiln.dll uses this library and is covered by it as follows: LeviLamina and its
+   Aya.dll uses this library and is covered by it as follows: LeviLamina and its
    use are covered by the GNU Lesser General Public License, version 3. Its header
-   files were used to build Kiln.dll. The library itself, LeviLamina.dll, is NOT in
+   files were used to build Aya.dll. The library itself, LeviLamina.dll, is NOT in
    this archive: you install it yourself, it is loaded when the game starts, and a
    modified version that is compatible with the interface can take its place.
    Its source code is at the address above, tag v26.60.14.
    The texts of both licenses are in licenses/LGPL-3.0.txt and licenses/GPL-3.0.txt.
 
-2. Contained in Kiln.dll or used for its data
+2. Contained in Aya.dll or used for its data
 
 ------------------------------------------------------------------------------
 ModMenu  https://github.com/liNoyn/ModMenu
@@ -240,7 +240,7 @@ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
 3. Libraries whose headers come with those of LeviLamina. Small parts of some of
-   them may be compiled into Kiln.dll.
+   them may be compiled into Aya.dll.
 
 ------------------------------------------------------------------------------
 EnTT 4.0.0  https://github.com/skypjack/entt
@@ -759,7 +759,7 @@ Some of the benchmark data in testdata/ is licensed differently:
 DATA FILES
 
 state_map.json comes from Chunker, see above.
-java_base.json was written by the author of Kiln: rules for how blocks are put
+java_base.json was written by the author of Aya: rules for how blocks are put
   together, boxes and angles of shapes, which character stands where in the
   pictures of a font, and which text of Bedrock Edition has the meaning of a
   text of Java Edition (names of the texts only). It describes formats and facts
@@ -770,8 +770,8 @@ sound_map.json holds names of sounds both games have, no recordings.
 ==============================================================================
 ACKNOWLEDGEMENTS
 
-No code or data of these projects is contained in Kiln:
+No code or data of these projects is contained in Aya:
 - Tessera by AFAlimru showed that a Bedrock client can change its resource packs
-  inside a world. Kiln does this with its own program.
+  inside a world. Aya does this with its own program.
 - Continuity by PepperCode1 and the documentation of OptiFine describe the formats
-  of connected textures that Kiln reads.
+  of connected textures that Aya reads.

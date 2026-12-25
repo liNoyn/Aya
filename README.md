@@ -1,8 +1,8 @@
-# Kiln
+# Aya
 
 <div align="center">
 
-[![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
+[![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Aya/releases)
 ![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-Windows%20x64-62b47a?style=flat-square)
 [![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
 [![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
@@ -11,11 +11,11 @@
 
 [日本語](README.ja.md) | [中文](README.zh-CN.md) | English
 
-Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft Bedrock Edition. It loads Java Edition resource packs directly from their ZIP archives on Bedrock for Windows with **dynamic switching**.
+Aya is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft Bedrock Edition. It loads Java Edition resource packs directly from their ZIP archives on Bedrock for Windows with **dynamic switching**.
 
 ## Showcase
 
-[Bare Bones](https://modrinth.com/resourcepack/bare-bones) runs on Kiln, together with the Complementary Unbound shader on [Arke](https://github.com/LiteLDev/Arke):
+[Bare Bones](https://modrinth.com/resourcepack/bare-bones) runs on Aya, together with the Complementary Unbound shader on [Arke](https://github.com/LiteLDev/Arke):
 ![Bare Bones + Complementary Unbound, sunset](assets/arke-sunset.jpg)
 ![Bare Bones + Complementary Unbound, day](assets/arke-day.jpg)
 
@@ -35,7 +35,7 @@ More in the [guide](GUIDE.md#known-limits).
 
 ## Usage
 
-Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14. Java Edition is not needed. Put the `Kiln` folder into `mods`, and your packs into `mods/Kiln/packs`.
+Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14. Java Edition is not needed. Put the `Aya` folder into `mods`, and your packs into `mods/Aya/packs`.
 
 | Key | Action |
 | --- | --- |
@@ -46,12 +46,12 @@ Settings and details are in the [guide](GUIDE.md). For use with other mods see [
 
 ## Reporting issues
 
-Please [include](https://github.com/liNoyn/Kiln/issues):
+Please [include](https://github.com/liNoyn/Aya/issues):
 
-- Kiln, game and LeviLamina versions
+- Aya, game and LeviLamina versions
 - Resource pack name and version, and the order if there are several
 - Steps to reproduce and screenshots
-- `mods/Kiln/data/packswitch.log` (it can contain folder names of your PC)
+- `mods/Aya/data/packswitch.log` (it can contain folder names of your PC)
 
 ## Third-party components
 
@@ -67,4 +67,4 @@ Please [include](https://github.com/liNoyn/Kiln/issues):
 | Chunker block state mappings | MIT |
 | Parts of LeviLamina's bundled headers | MIT, BSL-1.0, BSD, Apache-2.0 |
 
-Full texts: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Kiln itself is free to use, without published source: [LICENSE.txt](LICENSE.txt). Packs in the screenshots belong to their authors and are not included. Not an official Minecraft product; not approved by or associated with Mojang or Microsoft.
+Full texts: [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt). Aya itself is free to use, without published source: [LICENSE.txt](LICENSE.txt). Packs in the screenshots belong to their authors and are not included. Not an official Minecraft product; not approved by or associated with Mojang or Microsoft.

@@ -1,14 +1,14 @@
-# Kiln
+# Aya
 
 [日本語](GUIDE.ja.md) · [简体中文](GUIDE.zh-CN.md)
 
-Kiln lets you use **Java Edition resource packs** in Minecraft Bedrock Edition for Windows, as the ZIP you downloaded. You choose, stack and remove them while you play: no conversion, no restart, no leaving the world. **You do not need Java Edition.**
+Aya lets you use **Java Edition resource packs** in Minecraft Bedrock Edition for Windows, as the ZIP you downloaded. You choose, stack and remove them while you play: no conversion, no restart, no leaving the world. **You do not need Java Edition.**
 
 |||
 |---|---|
 |Version|0.2.0 (beta)|
 |Game|Minecraft Bedrock for Windows, **1.26.60.05** only|
-|Loader|[LeviLamina](https://github.com/LiteLDev/LeviLamina) client 26.60.8 or 26.60.14; with another one Kiln stays off|
+|Loader|[LeviLamina](https://github.com/LiteLDev/LeviLamina) client 26.60.8 or 26.60.14; with another one Aya stays off|
 |Packs|Java Edition 1.21 to 26.4, and older ones as far as Java itself would read them|
 
 This is a beta. Keep a backup of worlds you care about, and try it in another one first.
@@ -16,15 +16,17 @@ This is a beta. Keep a backup of worlds you care about, and try it in another on
 ## Install
 
 1. Install LeviLamina for the game version above.
-2. Unpack `Kiln-0.2.0-beta.zip` and put its `Kiln` folder into the `mods` folder of the game.
+2. Unpack `Aya-0.2.0-beta.zip` and put its `Aya` folder into the `mods` folder of the game.
 3. Start the game.
 
-With any other version of the game Kiln stays off and says so. The game itself is not affected.
+**If you used Kiln:** Aya is its new name. Start the game once with both installed: Aya takes over your packs and settings and asks you to remove `mods/Kiln`. Do that and start again.
+
+With any other version of the game Aya stays off and says so. The game itself is not affected.
 
 ## Use
 
 1. Press **F6**, in a world or on the title screen.
-2. Press **Open Java Pack Folder** and put the ZIP of a Java pack there, as it is. It appears in the list within seconds. The folder is `mods/Kiln/packs`.
+2. Press **Open Java Pack Folder** and put the ZIP of a Java pack there, as it is. It appears in the list within seconds. The folder is `mods/Aya/packs`.
 3. Press the arrow of a pack to use it. In the list on the right the **pack at the top wins**; its arrows change the order.
 4. Press **Done**. A message at the top tells what happens. After a few seconds the world has the new look, and you can go on playing meanwhile. The terrain may blink once at the end.
 
@@ -32,7 +34,7 @@ To remove a pack, press its arrow on the right and then **Done**. With none left
 
 **F3+T** reads the packs again, for example after you edited one.
 
-The button at the top left chooses the language of this screen and of the messages: the same as Minecraft, English, 日本語, 简体中文 or 繁體中文. When Minecraft speaks another language, Kiln uses English.
+The button at the top left chooses the language of this screen and of the messages: the same as Minecraft, English, 日本語, 简体中文 or 繁體中文. When Minecraft speaks another language, Aya uses English.
 
 Your ZIP files are never changed.
 
@@ -45,13 +47,13 @@ Your ZIP files are never changed.
 |"Shaders not used"|The pack has shaders for Java's renderer. Everything else of it is used|
 |A pack or files were left out|Only those are missing, the rest is applied|
 |The packs were not changed|The earlier look stays. Press F3+T to try again|
-|"Kiln is off"|The version of the game does not fit|
+|"Aya is off"|The version of the game does not fit|
 
 A switch that is cut off, even by closing the game by force, leaves either the packs before or the new ones, never a mix.
 
 ### Remove
 
-Close the game by its own button and delete `mods/Kiln`. If the game was ended by force before, some pictures of menus may look wrong afterwards: delete the folder `development_resource_packs/Kiln_Runtime` in the game's data as well.
+Close the game by its own button and delete `mods/Aya`. If the game was ended by force before, some pictures of menus may look wrong afterwards: delete the folder `development_resource_packs/Aya_Runtime` in the game's data as well.
 
 ## What works
 
@@ -82,36 +84,36 @@ It was tried with 23 published and private packs. Most of them were compared wit
 
 ## Together with Arke
 
-[Arke](https://github.com/LiteLDev/Arke) runs shader packs made for Iris and OptiFine. Put those ZIPs into Arke's folder and resource packs into Kiln's. Both can be changed while you play. Kiln does not need Arke and does not contain it.
+[Arke](https://github.com/LiteLDev/Arke) runs shader packs made for Iris and OptiFine. Put those ZIPs into Arke's folder and resource packs into Aya's. Both can be changed while you play. Aya does not need Arke and does not contain it.
 
 ## Together with other mods
 
-With [Harness](https://github.com/liNoyn/Harness) installed, Kiln tells other mods which packs are in use and when they change, and hands them the block pictures of the packs (contract `harness.block-textures.v1`), so that a map or a preview can look like the world. Its keys F6 and F3+T appear there too, for mods that show clashing keys. Kiln does not need Harness and does not contain it; alone, Harness changes nothing you see. The connection was checked with Harness 0.1.0 and a mod made for the test; which other mods use it is up to them. For authors there is a separate SDK.
+With [Harness](https://github.com/liNoyn/Harness) installed, Aya tells other mods which packs are in use and when they change, and hands them the block pictures of the packs (contract `harness.block-textures.v1`), so that a map or a preview can look like the world. Its keys F6 and F3+T appear there too, for mods that show clashing keys. Aya does not need Harness and does not contain it; alone, Harness changes nothing you see. The connection was checked with Harness 0.1.0 and a mod made for the test; which other mods use it is up to them. For authors there is a separate SDK.
 
 ## Settings
 
 |File|What for|
 |---|---|
-|`mods/Kiln/data/config.json`|`javaJar`: `-` (as delivered) uses Kiln's own description of Java and never opens a Java Edition. `auto` looks for an installed one and takes the version nearest to the packs; the path of a client `.jar` uses that one. An older jar can lack newer blocks. If a jar cannot be read, Kiln says so and goes on with its own description. Restart the game after a change.<br>`language`: `auto` (the same as Minecraft), `en_US`, `ja_JP`, `zh_CN` or `zh_TW`; the button in the F6 screen sets it|
-|`mods/Kiln/packs/<name of the pack>.options.json`|Settings of a pack that uses Respackopts. Edit it, then press F3+T|
+|`mods/Aya/data/config.json`|`javaJar`: `-` (as delivered) uses Aya's own description of Java and never opens a Java Edition. `auto` looks for an installed one and takes the version nearest to the packs; the path of a client `.jar` uses that one. An older jar can lack newer blocks. If a jar cannot be read, Aya says so and goes on with its own description. Restart the game after a change.<br>`language`: `auto` (the same as Minecraft), `en_US`, `ja_JP`, `zh_CN` or `zh_TW`; the button in the F6 screen sets it|
+|`mods/Aya/packs/<name of the pack>.options.json`|Settings of a pack that uses Respackopts. Edit it, then press F3+T|
 
-With [ModMenu](https://github.com/liNoyn/ModMenu) installed, Kiln is in its list and its button opens the same screen as F6.
+With [ModMenu](https://github.com/liNoyn/ModMenu) installed, Aya is in its list and its button opens the same screen as F6.
 
 ## Problems
 
 First see whether it is listed under "Known limits", and whether it is gone when all packs are off. Then tell:
 
-1. the versions of Minecraft, LeviLamina and Kiln, and your graphics card
+1. the versions of Minecraft, LeviLamina and Aya, and your graphics card
 2. the name and version of the pack and where it comes from; with several, their order
 3. what you did, what you saw and what you expected; a picture helps, best with one of Java Edition beside it
 4. other mods you use, and whether it also happens without them
 
-`mods/Kiln/data/packswitch.log` tells what a switch did, `switches.log` how long each part of it took. They hold names of packs and may hold folders of your PC: read them before you attach them. Do not attach packs or files of the game that others made.
+`mods/Aya/data/packswitch.log` tells what a switch did, `switches.log` how long each part of it took. They hold names of packs and may hold folders of your PC: read them before you attach them. Do not attach packs or files of the game that others made.
 
-The place for reports is <https://github.com/liNoyn/Kiln/issues>.
+The place for reports is <https://github.com/liNoyn/Aya/issues>.
 
 ## License
 
-Kiln is free to use; its source code is not published. See [LICENSE.txt](LICENSE.txt). The notices for the parts made by others are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+Aya is free to use; its source code is not published. See [LICENSE.txt](LICENSE.txt). The notices for the parts made by others are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-Kiln contains no pictures, sounds, models or programs of Minecraft and no resource packs. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.
+Aya contains no pictures, sounds, models or programs of Minecraft and no resource packs. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.
