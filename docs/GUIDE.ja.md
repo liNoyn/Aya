@@ -114,6 +114,6 @@ Iris／OptiFine用の影MODは [Arke](https://github.com/LiteLDev/Arke) が担�
 
 ## 利用条件
 
-無料で使えます。ソースコードは公開していません。くわしくは [LICENSE.txt](LICENSE.txt)（英語）を見てください。ほかの人が作った部品の表示は [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) にあります。
+無料で使えます。ソースコードは公開していません。くわしくは [LICENSE.txt](../LICENSE.txt)（英語）を見てください。ほかの人が作った部品の表示は [THIRD-PARTY-NOTICES.txt](../THIRD-PARTY-NOTICES.txt) にあります。
 
 Minecraftの絵、音、モデル、プログラムも、リソースパックも含んでいません。公式のMinecraft製品ではなく、MojangやMicrosoftの承認や関係はありません。

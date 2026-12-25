@@ -114,6 +114,6 @@ Aya 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源包
 
 ## 使用条件
 
-Aya 可免费使用，源代码不公开。详见 [LICENSE.txt](LICENSE.txt)（英文）。其他人制作的部分的声明见 [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt)。
+Aya 可免费使用，源代码不公开。详见 [LICENSE.txt](../LICENSE.txt)（英文）。其他人制作的部分的声明见 [THIRD-PARTY-NOTICES.txt](../THIRD-PARTY-NOTICES.txt)。
 
 Aya 不包含 Minecraft 的图片、声音、模型或程序，也不包含任何资源包。它不是 Minecraft 官方产品，未经 Mojang 或 Microsoft 认可，与其没有关联。

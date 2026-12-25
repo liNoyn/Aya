@@ -9,7 +9,7 @@
 
 </div>
 
-[日本語](README.ja.md) | [中文](README.zh-CN.md) | English
+[日本語](docs/README.ja.md) | [中文](docs/README.zh-CN.md) | English
 
 Aya is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft Bedrock Edition. It loads Java Edition resource packs directly from their ZIP archives on Bedrock for Windows with **dynamic switching**.
 
@@ -31,7 +31,7 @@ Aya is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft 
 - Shaders inside a resource pack do not run.
 - Rarely, the game stood still for 8 to 20 seconds during a switch, and once it closed while starting with a pack active. The causes are not known.
 
-More in the [guide](GUIDE.md#known-limits).
+More in the [guide](docs/GUIDE.md#known-limits).
 
 ## Usage
 
@@ -42,7 +42,7 @@ Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14.
 | `F6` | Choose packs and their order |
 | `F3+T` | Read the packs again |
 
-Settings and details are in the [guide](GUIDE.md). For use with other mods see [HARNESS.md](HARNESS.md).
+Settings and details are in the [guide](docs/GUIDE.md). For use with other mods see [HARNESS.md](docs/HARNESS.md).
 
 ## Reporting issues
 

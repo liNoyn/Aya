@@ -114,6 +114,6 @@ The place for reports is <https://github.com/liNoyn/Aya/issues>.
 
 ## License
 
-Aya is free to use; its source code is not published. See [LICENSE.txt](LICENSE.txt). The notices for the parts made by others are in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
+Aya is free to use; its source code is not published. See [LICENSE.txt](../LICENSE.txt). The notices for the parts made by others are in [THIRD-PARTY-NOTICES.txt](../THIRD-PARTY-NOTICES.txt).
 
 Aya contains no pictures, sounds, models or programs of Minecraft and no resource packs. It is not an official Minecraft product and is not approved by or associated with Mojang or Microsoft.
