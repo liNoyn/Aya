@@ -11,7 +11,7 @@
 
 [日本語](README.ja.md) | 中文 | [English](README.md)
 
-Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 模组。它可以在 Windows 版基岩版中直接加载下载的 Java 版资源包 ZIP，并在**游玩时**切换。不需要拥有 Java 版。
+Kiln 是面向 Minecraft 基岩版的 [LeviLamina](https://github.com/LiteLDev/LeviLamina) 模组。它可直接从 ZIP 压缩包在 Windows 基岩版中加载 Java 版资源包，并支持**动态切换**。
 
 ## 效果展示
 
@@ -35,7 +35,7 @@ Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/Lite
 
 ## 使用
 
-需要 Minecraft 基岩版 1.26.60.05 和 LeviLamina 客户端 26.60.8 或 26.60.14。将 `Kiln` 文件夹放入 `mods`，将资源包放入 `mods/Kiln/packs`。
+需要 Minecraft 基岩版 1.26.60.05 和 LeviLamina 客户端 26.60.8 或 26.60.14。不需要拥有 Java 版。将 `Kiln` 文件夹放入 `mods`，将资源包放入 `mods/Kiln/packs`。
 
 | 按键 | 作用 |
 | --- | --- |

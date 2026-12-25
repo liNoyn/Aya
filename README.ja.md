@@ -11,7 +11,7 @@
 
 日本語 | [中文](README.zh-CN.md) | [English](README.md)
 
-Kiln は、Minecraft 統合版（Bedrock Edition）用の [LeviLamina](https://github.com/LiteLDev/LeviLamina) MODです。Java版のリソースパックを、ダウンロードしたZIPのままWindows版で読み込み、**遊びながら**切り替えられます。Java版は必要ありません。
+Kiln は Minecraft Bedrock Edition 向けの [LeviLamina](https://github.com/LiteLDev/LeviLamina) MOD です。Java 版リソースパックを ZIP のまま Windows 版 Bedrock で直接読み込み、**動的に切り替え**られます。
 
 ## 実際の画面
 
@@ -35,7 +35,7 @@ Kiln で Bare Bones に [Cubic Sun & Moon](https://modrinth.com/resourcepack/cub
 
 ## 使い方
 
-Minecraft Bedrock 1.26.60.05 と、LeviLamina クライアント版 26.60.8 か 26.60.14 が必要です。`Kiln` フォルダーを `mods` に、パックのZIPを `mods/Kiln/packs` に入れます。
+Minecraft Bedrock 1.26.60.05 と、LeviLamina クライアント版 26.60.8 か 26.60.14 が必要です。Java 版は不要です。`Kiln` フォルダーを `mods` に、パックのZIPを `mods/Kiln/packs` に入れます。
 
 | キー | 動作 |
 | --- | --- |

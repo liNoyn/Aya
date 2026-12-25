@@ -11,7 +11,7 @@
 
 [日本語](README.ja.md) | [中文](README.zh-CN.md) | English
 
-Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft Bedrock Edition. It loads Java Edition resource packs on Bedrock for Windows, straight from the downloaded ZIP, and switches them **while you play**. Java Edition is not needed.
+Kiln is a [LeviLamina](https://github.com/LiteLDev/LeviLamina) mod for Minecraft Bedrock Edition. It loads Java Edition resource packs directly from their ZIP archives on Bedrock for Windows with **dynamic switching**.
 
 ## Showcase
 
@@ -35,7 +35,7 @@ More in the [guide](GUIDE.md#known-limits).
 
 ## Usage
 
-Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14. Put the `Kiln` folder into `mods`, and your packs into `mods/Kiln/packs`.
+Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14. Java Edition is not needed. Put the `Kiln` folder into `mods`, and your packs into `mods/Kiln/packs`.
 
 | Key | Action |
 | --- | --- |
