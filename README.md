@@ -1,5 +1,10 @@
 # Kiln
 
+[![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
+![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-Windows%20x64-62b47a?style=flat-square)
+[![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
+[![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
+
 [日本語](README.ja.md) · [简体中文](README.zh-CN.md)
 
 Kiln lets you use **Java Edition resource packs** in Minecraft Bedrock Edition for Windows, as the ZIP you downloaded. You choose, stack and remove them while you play: no conversion, no restart, no leaving the world. **You do not need Java Edition.**

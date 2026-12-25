@@ -1,5 +1,10 @@
 # Kiln
 
+[![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
+![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-Windows%20x64-62b47a?style=flat-square)
+[![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
+[![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
+
 [English](README.md) · [日本語](README.ja.md)
 
 Kiln 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源包**，下载的 ZIP 无需改动。可以一边游玩一边选择、叠加和移除：无需转换，无需重启，也不用退出世界。**不需要拥有 Java 版。**

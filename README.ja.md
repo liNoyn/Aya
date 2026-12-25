@@ -1,5 +1,10 @@
 # Kiln
 
+[![release](https://img.shields.io/badge/release-v0.2.0--beta-5596f6?style=flat-square)](https://github.com/liNoyn/Kiln/releases)
+![Minecraft Bedrock](https://img.shields.io/badge/Minecraft%20Bedrock-Windows%20x64-62b47a?style=flat-square)
+[![LeviLamina](https://img.shields.io/badge/LeviLamina-26.60-4f9db8?style=flat-square)](https://github.com/LiteLDev/LeviLamina)
+[![license](https://img.shields.io/badge/license-freeware-3b82f6?style=flat-square)](LICENSE.txt)
+
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 Java版のリソースパックを、ダウンロードしたZIPのまま統合版（Bedrock、Windows）で使うためのMODです。ワールドで遊びながら、選ぶ・重ねる・外すができます。変換も、再起動も、ワールドの入り直しも要りません。**Java版を持っていなくても使えます。**
