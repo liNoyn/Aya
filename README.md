@@ -42,7 +42,7 @@ Requires Minecraft Bedrock 1.26.60.05 and LeviLamina client 26.60.8 or 26.60.14.
 | `F6` | Choose packs and their order |
 | `F3+T` | Read the packs again |
 
-Settings and details are in the [guide](GUIDE.md).
+Settings and details are in the [guide](GUIDE.md). For use with other mods see [HARNESS.md](HARNESS.md).
 
 ## Reporting issues
 

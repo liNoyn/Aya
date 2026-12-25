@@ -42,7 +42,7 @@ Minecraft Bedrock 1.26.60.05 と、LeviLamina クライアント版 26.60.8 か 
 | `F6` | パックと順番を選ぶ |
 | `F3+T` | パックを読み直す |
 
-設定と詳しい説明は[説明書](GUIDE.ja.md)にあります。
+設定と詳しい説明は[説明書](GUIDE.ja.md)にあります。ほかのMODとの連携は [HARNESS.ja.md](HARNESS.ja.md) へ。
 
 ## 不具合の報告
 

@@ -42,7 +42,7 @@ Kiln 是一个用于 Minecraft 基岩版的 [LeviLamina](https://github.com/Lite
 | `F6` | 选择资源包及其顺序 |
 | `F3+T` | 重新读取资源包 |
 
-设置和详细说明见[说明](GUIDE.zh-CN.md)。
+设置和详细说明见[说明](GUIDE.zh-CN.md)。与其他模组联动见 [HARNESS.zh-CN.md](HARNESS.zh-CN.md)。
 
 ## 报告问题
 
