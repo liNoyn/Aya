@@ -6,7 +6,7 @@ Aya 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源包
 
 |||
 |---|---|
-|版本|0.1.0（测试版）|
+|版本|0.1.1（测试版）|
 |游戏|仅支持 Windows 版 Minecraft 基岩版 **1.26.60.05**|
 |加载器|[LeviLamina](https://github.com/LiteLDev/LeviLamina) 客户端 26.60.8 或 26.60.14；其他版本下 Aya 不会启用|
 |资源包|面向 Java 版 1.21 至 26.4 的资源包；更旧的资源包，在 Java 版自身能读取的范围内也可使用|
@@ -16,7 +16,7 @@ Aya 让你在 Windows 版 Minecraft 基岩版中直接使用 **Java 版资源包
 ## 安装
 
 1. 为上述版本的游戏安装 LeviLamina。
-2. 解压 `Aya-0.1.0-beta.zip`，把其中的 `Aya` 文件夹放入游戏的 `mods` 文件夹。
+2. 解压 `Aya-0.1.1-beta.zip`，把其中的 `Aya` 文件夹放入游戏的 `mods` 文件夹。
 3. 启动游戏。
 
 **如果你使用过 Kiln：** Aya 是它的新名称。先在两者都安装的情况下启动一次游戏，Aya 会沿用你的资源包和设置，并提示你删除 `mods/Kiln`。删除后重新启动即可。

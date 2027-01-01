@@ -2,6 +2,10 @@
 
 [日本語](CHANGELOG.ja.md) · [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.1.1 (beta)
+
+- Fixed: beside another mod that brings a resource pack of its own (JavaChat, for one), only the pictures of a Java pack changed. The shapes of blocks and connected textures stayed those of Bedrock, as if the reload had done nothing. Aya now sees the order of the packs from where the game's own packs lie, whatever other mods add.
+
 ## 0.1.0 (beta)
 
 Aya reads resource packs of Java Edition as they are, inside a world.
