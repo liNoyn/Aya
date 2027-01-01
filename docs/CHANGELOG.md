@@ -4,6 +4,7 @@
 
 ## 0.1.1 (beta)
 
+- Fixed redstone dust drawing across signal strength numbers in Redstone Tweaks.
 - Fixed: beside another mod that brings a resource pack of its own (JavaChat, for one), only the pictures of a Java pack changed. The shapes of blocks and connected textures stayed those of Bedrock, as if the reload had done nothing. Aya now sees the order of the packs from where the game's own packs lie, whatever other mods add.
 
 ## 0.1.0 (beta)
