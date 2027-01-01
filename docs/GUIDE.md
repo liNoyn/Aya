@@ -6,7 +6,7 @@ Aya lets you use **Java Edition resource packs** in Minecraft Bedrock Edition fo
 
 |||
 |---|---|
-|Version|0.2.0 (beta)|
+|Version|0.1.0 (beta)|
 |Game|Minecraft Bedrock for Windows, **1.26.60.05** only|
 |Loader|[LeviLamina](https://github.com/LiteLDev/LeviLamina) client 26.60.8 or 26.60.14; with another one Aya stays off|
 |Packs|Java Edition 1.21 to 26.4, and older ones as far as Java itself would read them|
@@ -16,7 +16,7 @@ This is a beta. Keep a backup of worlds you care about, and try it in another on
 ## Install
 
 1. Install LeviLamina for the game version above.
-2. Unpack `Aya-0.2.0-beta.zip` and put its `Aya` folder into the `mods` folder of the game.
+2. Unpack `Aya-0.1.0-beta.zip` and put its `Aya` folder into the `mods` folder of the game.
 3. Start the game.
 
 **If you used Kiln:** Aya is its new name. Start the game once with both installed: Aya takes over your packs and settings and asks you to remove `mods/Kiln`. Do that and start again.

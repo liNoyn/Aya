@@ -22,7 +22,7 @@
 
 ## 例
 
-ヘッダーは [Releases](https://github.com/liNoyn/Aya/releases) の `Aya-SDK-0.2.0-beta.zip` に、サンプルMODと一緒に入っています。あなたのMODは Aya にも Harness にもリンクせず、どちらもなくても動きます。
+ヘッダーは [Releases](https://github.com/liNoyn/Aya/releases) の `Aya-SDK-0.1.0-beta.zip` に、サンプルMODと一緒に入っています。あなたのMODは Aya にも Harness にもリンクせず、どちらもなくても動きます。
 
 ```cpp
 #include "aya_harness.h"
@@ -53,6 +53,6 @@ void disable() {
 
 ## 確かめた範囲
 
-Aya 0.2.0 ベータ版と Harness 0.1.0、確認用に作ったMODの組み合わせと、Harness なしの Aya です。公開されているMODとの組み合わせは、まだ試していません。
+Aya 0.1.0 ベータ版と Harness 0.1.0、確認用に作ったMODの組み合わせと、Harness なしの Aya です。公開されているMODとの組み合わせは、まだ試していません。
 
 Harness 自体の使い方は [Harness のページ](https://github.com/liNoyn/Harness) にあります。

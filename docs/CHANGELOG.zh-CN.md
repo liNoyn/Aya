@@ -2,7 +2,7 @@
 
 [English](CHANGELOG.md) · [日本語](CHANGELOG.ja.md)
 
-## 0.2.0（测试版）
+## 0.1.0（测试版）
 
 Aya 可在世界中直接读取 Java 版资源包。
 

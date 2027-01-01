@@ -2,7 +2,7 @@
 
 [English](CHANGELOG.md) · [简体中文](CHANGELOG.zh-CN.md)
 
-## 0.2.0（ベータ版）
+## 0.1.0（ベータ版）
 
 Java版のリソースパックを、ワールドの中でそのまま読みます。
 

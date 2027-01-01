@@ -2,7 +2,7 @@
 
 [日本語](CHANGELOG.ja.md) · [简体中文](CHANGELOG.zh-CN.md)
 
-## 0.2.0 (beta)
+## 0.1.0 (beta)
 
 Aya reads resource packs of Java Edition as they are, inside a world.
 

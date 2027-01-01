@@ -22,7 +22,7 @@
 
 ## 示例
 
-头文件位于 [Releases](https://github.com/liNoyn/Aya/releases) 的 `Aya-SDK-0.2.0-beta.zip` 中，其中还有完整的示例模组。你的模组无需链接 Aya 或 Harness，没有它们时也能照常运行。
+头文件位于 [Releases](https://github.com/liNoyn/Aya/releases) 的 `Aya-SDK-0.1.0-beta.zip` 中，其中还有完整的示例模组。你的模组无需链接 Aya 或 Harness，没有它们时也能照常运行。
 
 ```cpp
 #include "aya_harness.h"
@@ -53,6 +53,6 @@ void disable() {
 
 ## 已确认的范围
 
-Aya 0.2.0 测试版与 Harness 0.1.0 及一个测试用模组的组合，以及没有 Harness 的 Aya。尚未与任何已发布的模组一起测试。
+Aya 0.1.0 测试版与 Harness 0.1.0 及一个测试用模组的组合，以及没有 Harness 的 Aya。尚未与任何已发布的模组一起测试。
 
 Harness 本身的用法见[其页面](https://github.com/liNoyn/Harness)。

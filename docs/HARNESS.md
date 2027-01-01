@@ -22,7 +22,7 @@ During a switch the pictures before stay available until the new offer comes. If
 
 ## Example
 
-The headers are in `Aya-SDK-0.2.0-beta.zip` under [Releases](https://github.com/liNoyn/Aya/releases), together with a complete sample mod. Your mod links neither Aya nor Harness and keeps running without them.
+The headers are in `Aya-SDK-0.1.0-beta.zip` under [Releases](https://github.com/liNoyn/Aya/releases), together with a complete sample mod. Your mod links neither Aya nor Harness and keeps running without them.
 
 ```cpp
 #include "aya_harness.h"
@@ -53,6 +53,6 @@ To ask only now and then which packs are in use, the functions of `Aya.dll` are 
 
 ## What was checked
 
-Aya 0.2.0 beta with Harness 0.1.0 and a mod made for the test, and Aya without Harness. No published mod has been tried with it yet.
+Aya 0.1.0 beta with Harness 0.1.0 and a mod made for the test, and Aya without Harness. No published mod has been tried with it yet.
 
 How Harness itself works is explained on [its page](https://github.com/liNoyn/Harness).
