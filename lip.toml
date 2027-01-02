@@ -6,7 +6,7 @@ version = "0.1.1-beta"
 name = "Aya"
 description = "A Java Edition resource pack loader for Minecraft Bedrock Edition with support for OptiFine extensions, modern item definitions and dynamic resource reloading."
 tags = ["visual", "resource-pack"]
-logo = "https://raw.githubusercontent.com/liNoyn/Aya/refs/heads/main/assets/icon.png"
+logo = "https://raw.githubusercontent.com/liNoyn/Aya/main/assets/icon.png"
 
 [[variants.""]]
 side = "client"
