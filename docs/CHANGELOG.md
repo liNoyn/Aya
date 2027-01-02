@@ -2,6 +2,10 @@
 
 [日本語](CHANGELOG.ja.md) · [简体中文](CHANGELOG.zh-CN.md)
 
+## 0.1.2 (beta)
+
+- Removed progress and success banners during gameplay. Warnings and errors now slide in at the top right with shorter messages and pixel icons.
+
 ## 0.1.1 (beta)
 
 - Fixed redstone dust drawing across signal strength numbers in Redstone Tweaks.

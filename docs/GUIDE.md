@@ -6,7 +6,7 @@ Aya lets you use **Java Edition resource packs** in Minecraft Bedrock Edition fo
 
 |||
 |---|---|
-|Version|0.1.1 (beta)|
+|Version|0.1.2 (beta)|
 |Game|Minecraft Bedrock for Windows, **1.26.60.05** only|
 |Loader|[LeviLamina](https://github.com/LiteLDev/LeviLamina) client 26.60.8 or 26.60.14; with another one Aya stays off|
 |Packs|Java Edition 1.21 to 26.4, and older ones as far as Java itself would read them|
@@ -16,7 +16,7 @@ This is a beta. Keep a backup of worlds you care about, and try it in another on
 ## Install
 
 1. Install LeviLamina for the game version above.
-2. Unpack `Aya-0.1.1-beta.zip` and put its `Aya` folder into the `mods` folder of the game.
+2. Unpack `Aya-0.1.2-beta.zip` and put its `Aya` folder into the `mods` folder of the game.
 3. Start the game.
 
 **If you used Kiln:** Aya is its new name. Start the game once with both installed: Aya takes over your packs and settings and asks you to remove `mods/Kiln`. Do that and start again.
@@ -28,7 +28,7 @@ With any other version of the game Aya stays off and says so. The game itself is
 1. Press **F6**, in a world or on the title screen.
 2. Press **Open Java Pack Folder** and put the ZIP of a Java pack there, as it is. It appears in the list within seconds. The folder is `mods/Aya/packs`.
 3. Press the arrow of a pack to use it. In the list on the right the **pack at the top wins**; its arrows change the order.
-4. Press **Done**. A message at the top tells what happens. After a few seconds the world has the new look, and you can go on playing meanwhile. The terrain may blink once at the end.
+4. Press **Done**. After a few seconds the world has the new look, and you can go on playing meanwhile. The terrain may blink once at the end.
 
 To remove a pack, press its arrow on the right and then **Done**. With none left everything looks as before. **Cancel** and Esc change nothing.
 

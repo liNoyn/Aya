@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/liNoyn/Aya"
-version = "0.1.1-beta"
+version = "0.1.2-beta"
 
 [info]
 name = "Aya"
